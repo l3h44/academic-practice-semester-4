@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Дни до Нового года</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <!-- Поле ввода даты, которую пользователь указывает в формате дд.мм.гггг. -->
+      <label class="field">
+        <span>Введите дату в формате дд.мм.гггг</span>
+        <input id="dateInput" type="text" placeholder="15.06.2026" />
+      </label>
+
+      <!-- Кнопка запускает расчет дней до Нового года и проверку високосного года. -->
+      <button id="checkButton" type="button">Рассчитать</button>
+
+      <!-- Первый блок нужен для вывода количества дней до 31 декабря указанного года. -->
+      <div id="daysResult" class="result">Количество дней до Нового года</div>
+
+      <!-- Второй блок показывает, является ли год високосным. -->
+      <div id="leapResult" class="result">Информация о високосном годе</div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
